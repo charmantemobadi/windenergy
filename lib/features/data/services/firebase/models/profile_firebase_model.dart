@@ -2,7 +2,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:windenergy/features/domain/entities/profile.dart';
 
 class ProfileFirebaseModel extends Profile {
-  const ProfileFirebaseModel({ super.id,super.email,super.fullName,-super.createdAt,
+  const ProfileFirebaseModel({ super.id,super.email,super.fullName,super.createdAt,
   });
  factory ProfileFirebaseModel.fromMap({
     required Map<String, dynamic> map,

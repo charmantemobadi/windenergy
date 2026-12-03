@@ -1,5 +1,4 @@
 import 'package:windenergy/features/domain/entities/position.dart';
-import 'package:windenergy/utils/domain/entities/position.dart';
 
 class PositionFirebaseModel extends Position {
   const PositionFirebaseModel({super.latitude,super.longitude,
